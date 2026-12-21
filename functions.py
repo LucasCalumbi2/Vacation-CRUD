@@ -10,7 +10,7 @@ def logarADM():
         if dados[4] == "ADM:":
             if dados[5] == nomeADMlogar:
                 if dados[6] == senhaADMlogar:
-                    if dados[8] == senhaADMlogar:
+                    if dados[8] == str(senhaADMlogar):
                         return "Login para ADM autorizado."
     arquivo.close()
     arquivo1 = open("bancoDeDados.txt", "a", encoding="utf-8")
