@@ -61,3 +61,34 @@ def usuarioLogar(respostaLogin):
         arquivo1.write(f"\nTentativa de login para ADMINISTRADOR: {nomeADMlogar} {sobrenomeADMlogar} Senha digitada: {senhaADMlogar}")
         arquivo1.close()
         return "Login para ADM não autorizado."
+
+def gerenciarMenu(respostaLogin, respostaMenu):
+    if respostaLogin == 1:
+        if respostaMenu == 1:
+            print("mostrar matricula")
+            return        
+        elif respostaMenu == 2:
+            print("mostrar notas")
+            return
+        elif respostaMenu == 3:
+            print("mostrar faltas")
+            return
+        elif respostaMenu == 4:
+            print("encerrar")
+            return    
+    elif respostaLogin == 2:
+        if respostaMenu == 1:
+            print("mostrar matricula ocultada do aluno")
+            return
+        elif respostaMenu == 2:
+            print("inserir notas do aluno")
+            return
+        elif respostaMenu == 3:
+            print("inserir faltas do aluno")
+            return
+        elif respostaMenu == 4:
+            print("encerrar")  
+            return
+    elif respostaLogin == 3:
+        print("muitas opcoes de adm")
+        return
