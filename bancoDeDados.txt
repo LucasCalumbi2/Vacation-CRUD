@@ -11,3 +11,8 @@ Login feito com êxito para ESTUDANTE: Anna Senha: 202020202020
 Login feito com êxito para ADMINISTRADOR: Lucas Calumbi Senha: 101010101010
 Tentativa de login para ADMINISTRADOR: Lucas Calumbi Senha digitada: 0
 Login feito com êxito para ESTUDANTE: Lucas Senha: 101010101010
+Login feito com êxito para ESTUDANTE: Lucas Senha: 101010101010
+Login feito com êxito para ESTUDANTE: Lucas Senha: 101010101010
+Login feito com êxito para ESTUDANTE: Lucas Senha: 101010101010
+Login feito com êxito para ESTUDANTE: Lucas Senha: 101010101010
+Login feito com êxito para ESTUDANTE: Lucas Senha: 101010101010

@@ -66,7 +66,7 @@ def gerenciarMenu(respostaLogin, respostaMenu):
     if respostaLogin == 1:
         if respostaMenu == 1:
             print("mostrar matricula")
-            return        
+            return
         elif respostaMenu == 2:
             print("mostrar notas")
             return
@@ -75,7 +75,7 @@ def gerenciarMenu(respostaLogin, respostaMenu):
             return
         elif respostaMenu == 4:
             print("encerrar")
-            return    
+            return
     elif respostaLogin == 2:
         if respostaMenu == 1:
             print("mostrar matricula ocultada do aluno")

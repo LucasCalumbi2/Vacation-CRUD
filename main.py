@@ -13,7 +13,9 @@ while True:
                 print("Login estudante feito com sucesso.")
                 print("Escolha a opção que voce deseje acessar: \nDigite 1 para consultar seus dados. \nDigite 2 para visualizar suas notas. \nDigite 3 para visualizar suas faltas. \nDigite 4 para encerrar.")
                 respostaMenu = int(input("Digite a opção que você deseje acessar: "))
-                print(gerenciarMenu(respostaLogin, respostaMenu))
+                print()            
+                gerenciarMenu(respostaLogin, respostaMenu)
+                print()
             else:
                 print("deu errado")
         
